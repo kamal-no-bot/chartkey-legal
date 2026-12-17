@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ChartKey — Privacy Policy</title>
+  <title>ChartKey Privacy Policy</title>
   <style>
     :root { color-scheme: light dark; --bg:#fff; --fg:#1a1a1a; --muted:#555;
             --accent:#2E9EA3; --rule:#e5e5e5; }
@@ -28,45 +28,78 @@
   </style>
 </head>
 <body><main>
-  <h1>ChartKey — Privacy Policy</h1>
-  <p class="meta">Effective date: July 30, 2026</p>
+  <h1>ChartKey Privacy Policy</h1>
+  <p class="meta">Effective date: December 17, 2026</p>
 
   <p>ChartKey is a medical keyboard for iPhone and iPad. You type with it all
   day, so its privacy model has to be stronger than a promise. The short
   version:</p>
 
   <div class="highlight"><p><strong>The keyboard cannot send what you type
-  anywhere — it contains no networking code at all.</strong> No servers, no
-  accounts, no ads, no analytics SDKs, no tracking. What you type stays on
-  your device.</p></div>
+  anywhere: it opens no network connection, and the page it uses only for the
+  microphone is blocked from loading anything.</strong> No accounts, no ads,
+  no analytics SDKs, no tracking. What you type stays on your device.</p></div>
 
   <h2>What you type</h2>
-  <p>Everything the keyboard does — autocorrect, abbreviation expansion, dot
-  phrases, drug-name search — runs entirely on your device, against
-  dictionaries that ship inside the app. The keyboard extension has no network
-  access by architecture: there is no networking code in it, so there is
-  nothing to "opt out" of. Your keystrokes are never logged, stored as text,
-  or transmitted, by us or anyone else.</p>
+  <p>Everything the keyboard does (autocorrect, abbreviation expansion, dot
+  phrases, drug-name search) runs entirely on your device, against
+  dictionaries that ship inside the app. The keyboard opens no network
+  connection, so there is nothing to "opt out" of. Your keystrokes are never
+  logged, stored as text, or transmitted, by us or anyone else.</p>
 
-  <h2>Full Access — what it is and isn't</h2>
+  <h2>Full Access: what it is and isn't</h2>
   <p>iOS asks you to grant keyboards "Full Access" before they can share data
-  with their container app. In ChartKey, Full Access enables exactly one
-  thing: a private App Group container on your device that the keyboard and
-  the ChartKey app use to share your settings, your custom snippets and your
-  learned words. Nothing in that container leaves your device. Without Full
-  Access the keyboard still works, with built-in data only.</p>
+  with their container app. In ChartKey, Full Access enables a private App
+  Group container on your device that the keyboard and the ChartKey app use
+  to share your settings, your custom snippets and your learned words, and it
+  lets the keyboard use the microphone for dictation if you use that. Nothing
+  in that container leaves your device. Without Full Access the keyboard still
+  works, with built-in data only.</p>
 
-  <h2>Learned words and iCloud</h2>
+  <h2>Dictation and the microphone</h2>
+  <p>Dictation turns your speech into text with Apple's speech recognition,
+  running on your device, with a medical word list built from ChartKey's own
+  dictionary. Your audio and your words are not sent to us, and we keep no
+  recordings. The microphone and speech recognition permissions are asked for
+  in the ChartKey app, and you can turn either off in iOS Settings at any
+  time.</p>
+  <ul>
+    <li><strong>In the app,</strong> you read and edit the text before it is
+    used anywhere.</li>
+    <li><strong>In the keyboard</strong> (Settings, Dictation, Dictate in the
+    keyboard): with Full Access, the keyboard records through a hidden page
+    that is blocked from loading anything, Apple's on-device recognition
+    writes the words, and they go straight into the field you are typing in.
+    iOS shows its microphone indicator while the keyboard listens.</li>
+    <li><strong>Keep the mic ready</strong> (off unless you turn it on): after
+    a dictation in the app, the app can keep the microphone ready in the
+    background for the time you pick, so your next dictation from the keyboard
+    needs no trip to the app. iOS shows the microphone indicator the whole
+    time, a Live Activity shows the time left with a Stop button, and nothing
+    is recognized or kept between dictations.</li>
+  </ul>
+
+  <h2>Learned words, templates and iCloud</h2>
   <p>Words you teach ChartKey are stored on your device, and mirrored through
   Apple's iCloud Key-Value Store so your other devices signed into the same
-  Apple Account learn them too. That mirror lives in <em>your</em> iCloud,
-  under your Apple Account; we cannot read it and we operate no server that
-  ever sees it. Deleting the app and its iCloud data removes it.</p>
+  Apple Account learn them too. If you turn on template sync, your templates
+  and folders are also kept in a file in your own iCloud Drive, so your other
+  devices have them. Both live in <em>your</em> iCloud, under your Apple
+  Account; we cannot read them and we operate no server that ever sees them.
+  Deleting the app and its iCloud data removes them.</p>
+
+  <h2>The app's one network call</h2>
+  <p>At most once a month, the ChartKey app (never the keyboard) makes one
+  small request for a shared setting that lets ChartKey take you straight back
+  to the app you were typing in after dictation. It carries no account, no
+  device details and nothing you typed, and the temporary login it uses is
+  deleted the same moment.</p>
 
   <h2>Usage counters</h2>
-  <p>ChartKey's Time-Saved report is computed from anonymous integer counters
-  (for example, "number of expansions this month") kept on your device. The
-  counters contain no text and are never transmitted.</p>
+  <p>ChartKey's Time-Saved report and its list of features you have tried are
+  computed from anonymous integer counters (for example, "number of
+  expansions this month") kept on your device. The counters contain no text
+  and are never transmitted.</p>
 
   <h2>Keyboard status</h2>
   <p>The app checks Apple's list of enabled keyboards on your device solely to
@@ -83,11 +116,14 @@
   <ul>
     <li>Keystrokes or typed content collected: <strong>none, ever</strong></li>
     <li>Personal data collected by the developer: <strong>none</strong></li>
+    <li>Audio or dictated text collected: <strong>none</strong>; speech is
+    recognized on your device</li>
     <li>Accounts: <strong>none</strong></li>
     <li>Analytics or tracking SDKs: <strong>none</strong></li>
     <li>Ads: <strong>none</strong></li>
     <li>Data shared with third parties: <strong>none</strong></li>
-    <li>iCloud: learned-word mirror in your private iCloud Key-Value Store only</li>
+    <li>iCloud: learned words in your private iCloud Key-Value Store, and your
+    templates in your own iCloud Drive when template sync is on</li>
   </ul>
 
   <h2>Children's Privacy</h2>
@@ -96,9 +132,9 @@
 
   <h2>Changes to This Policy</h2>
   <p>If we ever change how ChartKey handles data, we will update this page and
-  the effective date above before the change ships. Given the keyboard's
-  no-network architecture, a change that added any collection would be a
-  fundamental redesign — not a quiet edit.</p>
+  the effective date above before the change ships. Because the keyboard opens
+  no network connection, a change that added any collection would be a
+  fundamental redesign, not a quiet edit.</p>
 
   <h2>Contact</h2>
   <p>Questions about privacy: <a href="mailto:support@madebykamal.app">support@madebykamal.app</a></p>
